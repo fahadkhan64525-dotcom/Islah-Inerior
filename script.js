@@ -147,17 +147,27 @@ const galleries = {
     ]
   },
   balcony: {
-    title: 'Balcony & Exterior',
+    title: 'Balcony',
     images: [
-      ['assets/IMG-20261220-WA0007.jpg', 'Modern home exterior with balconies'],
-      ['assets/IMG-20261220-WA0061.jpg', 'Bright home interior with outdoor views']
+      ['blacony%20-%20Copy/WhatsApp%20Image%202026-12-20%20at%208.03.49%20PM.jpeg', 'Balcony seating with plants and sunset views'],
+      ['blacony%20-%20Copy/WhatsApp%20Image%202026-12-20%20at%208.03.48%20PM.jpeg', 'Balcony swing chair with an evening city view'],
+      ['blacony%20-%20Copy/WhatsApp%20Image%202026-12-20%20at%208.03.48%20PM%20%281%29.jpeg', 'Balcony lounge with a hanging chair and city view'],
+      ['blacony%20-%20Copy/WhatsApp%20Image%202026-12-20%20at%208.03.48%20PM%20%282%29.jpeg', 'Compact balcony with a cozy seating area'],
+      ['blacony%20-%20Copy/WhatsApp%20Image%202026-12-20%20at%208.03.47%20PM.jpeg', 'Wood-finish balcony with outdoor lounge seating'],
+      ['blacony%20-%20Copy/WhatsApp%20Image%202026-12-20%20at%208.03.47%20PM%20%281%29.jpeg', 'Balcony with vertical garden and seating'],
+      ['blacony%20-%20Copy/WhatsApp%20Image%202026-12-20%20at%208.03.46%20PM.jpeg', 'Contemporary balcony with lounge chairs']
     ]
   },
   office: {
     title: 'Office Interior',
     images: [
-      ['assets/IMG-20261216-WA0043.jpg', 'Contemporary interior design concept'],
-      ['siteworking/IMG_20221110_173146.jpg', 'Completed interior with custom partition']
+      ['office%20-%20Copy/WhatsApp%20Image%202026-12-20%20at%208.08.31%20PM.jpeg', 'Contemporary executive office with city views'],
+      ['office%20-%20Copy/WhatsApp%20Image%202026-12-20%20at%208.08.31%20PM%20%281%29.jpeg', 'Executive desk with certificate display'],
+      ['office%20-%20Copy/WhatsApp%20Image%202026-12-20%20at%208.08.31%20PM%20%282%29.jpeg', 'Private office with illuminated feature wall'],
+      ['office%20-%20Copy/WhatsApp%20Image%202026-12-20%20at%208.08.30%20PM.jpeg', 'Customer care office workstation'],
+      ['office%20-%20Copy/WhatsApp%20Image%202026-12-20%20at%208.08.30%20PM%20%281%29.jpeg', 'Executive office with lounge seating'],
+      ['office%20-%20Copy/WhatsApp%20Image%202026-12-20%20at%208.08.30%20PM%20%282%29.jpeg', 'Modern office meeting room'],
+      ['office%20-%20Copy/WhatsApp%20Image%202026-12-20%20at%208.08.29%20PM.jpeg', 'Office workspace with collaborative seating']
     ]
   },
   showroom: {
