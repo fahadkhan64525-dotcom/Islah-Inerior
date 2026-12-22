@@ -25,16 +25,18 @@ revealEls.forEach(el => obs.observe(el));
 // Form submit
 function handleSubmit(e) {
   e.preventDefault();
-  const btn = e.target.querySelector('.form-submit');
-  btn.textContent = 'Sent ✓';
-  btn.style.background = '#2A8A4A';
-  btn.style.color = '#fff';
-  setTimeout(() => {
-    btn.textContent = 'Send Enquiry →';
-    btn.style.background = '';
-    btn.style.color = '';
-    e.target.reset();
-  }, 3500);
+  const form = e.currentTarget;
+  const data = new FormData(form);
+  const name = [data.get('firstName'), data.get('lastName')].filter(Boolean).join(' ');
+  const message = [
+    `New enquiry from ${name}`,
+    `Phone: ${data.get('phone') || 'Not provided'}`,
+    `Email: ${data.get('email') || 'Not provided'}`,
+    `Project type: ${data.get('projectType') || 'Not specified'}`,
+    `Project details: ${data.get('projectDetails') || 'Not provided'}`
+  ].join('\n');
+
+  window.open(`https://wa.me/919811932393?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
 }
 
 // Loader: counts up, then the two doors open
